@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.shop.bean.BeanTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2025-11-15T11:50:33.048Z" hostname="LIM-H-J" time="0.034">
+  <properties/>
+  <testcase name="getOneBeanTest()" classname="com.example.shop.bean.BeanTest" time="0.016"/>
+  <testcase name="getAllBeanTest()" classname="com.example.shop.bean.BeanTest" time="0.002"/>
+  <system-out><![CDATA[com.example.shop.bean.MyBean@6fff253c
+com.example.shop.bean.MyBean@6fff253c
+com.example.shop.bean.MyBean@6e57e95e
+org.springframework.context.annotation.internalConfigurationAnnotationProcessor
+org.springframework.context.annotation.internalAutowiredAnnotationProcessor
+org.springframework.context.annotation.internalCommonAnnotationProcessor
+org.springframework.context.annotation.internalPersistenceAnnotationProcessor
+org.springframework.context.event.internalEventListenerProcessor
+org.springframework.context.event.internalEventListenerFactory
+testConfig
+myBean
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
